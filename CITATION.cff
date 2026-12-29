@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Si usas esta investigación, cítala así y enlaza a su página."
+type: dataset
+title: "Granada en cifras: ciberdelitos, empresas atacadas y detenciones"
+abstract: >-
+  Ciberdelitos conocidos en la provincia de Granada, casos publicados desde 2021 y mediciones propias, con dos guías para negocios pequeños.
+authors:
+  - name: "Nodus Inteligencia"
+    website: "https://www.nodusinteligencia.com/"
+    email: contacto@nodusinteligencia.com
+date-released: 2026-12-28
+url: "https://www.nodusinteligencia.com/investigacion-ciberdelitos-granada.html"
+repository-code: "https://github.com/NodusAdmin/investigacion-ciberdelitos-granada"
+license: CC-BY-NC-4.0
+keywords:
+  - ciberdelitos
+  - Granada
+  - ciberseguridad
+  - pymes
+  - DMARC
